@@ -4,6 +4,14 @@ Personal portfolio covering clinical engineering, applied AI, software integrati
 
 **[Visit the live website](https://mahersheikhi.com/)** · [GitHub profile](https://github.com/mahersheikhi)
 
+## Live demo
+
+[**Open the portfolio →**](https://mahersheikhi.com/)
+
+1. Select **View Projects** to explore the engineering and AI projects.
+2. Open **CV (EN)** or **CV (DE)** to view either résumé as a PDF.
+3. Try [**Clinical Flow**](https://mahersheikhi.com/clinical-flow-fde-case-study/dist/) and select **Run evaluation**. The demo shows how a missing field in a simulated referral is flagged for human review and recorded in an audit event. It uses synthetic data only and makes no clinical decisions.
+
 ## Featured projects
 
 | Project | Focus |
