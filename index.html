@@ -8,7 +8,7 @@
     <title>Maher Sheikhi | Clinical Engineer | Medical Device Consultant | Passionate about AI-driven solutions for healthcare</title>
 
     <meta name="description" content="Maher Sheikhi - Clinical Engineer specialising in neuromodulation and implantable medical devices. Passionate about innovative AI-driven solutions for healthcare and medical challenges.">
-    <meta name="keywords" content="Clinical Engineer, BCI, Brain Computer Interface, Neurotechnology, Medical Devices, AI Healthcare, Cochlear Implant, EEG, EMG, Munich">
+    <meta name="keywords" content="Clinical Engineer, BCI, Brain Computer Interface, Neurotechnology, Medical Devices, AI Healthcare, Cochlear Implant, EEG, EMG, PyTorch, Transformer, Munich">
     <meta name="author" content="Maher Sheikhi">
 
     <meta property="og:title" content="Maher Sheikhi | Clinical Engineer">
@@ -59,11 +59,11 @@
                 <div class="hero-cta">
                     <a href="#contact" class="btn btn-primary">Get in touch</a>
                     <a href="#projects" class="btn btn-secondary">View Projects</a>
-                    <a href="./cv/Maher_Sheikhi_CV_EN_Public.pdf?v=profile-alignment" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-button" aria-label="View English CV (PDF)">
+                    <a href="./cv/Maher_Sheikhi_CV_EN_Public.pdf?v=transformer-comparison-20261207" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-button" aria-label="View English CV (PDF)">
                         <span>CV (EN)</span>
                         <svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true" focusable="false" class="cv-flag"><rect width="24" height="18" fill="#012169"/><path d="M0 0L24 18M24 0L0 18" stroke="#fff" stroke-width="4"/><path d="M0 0L24 18M24 0L0 18" stroke="#C8102E" stroke-width="1.7"/><path d="M12 0V18M0 9H24" stroke="#fff" stroke-width="5"/><path d="M12 0V18M0 9H24" stroke="#C8102E" stroke-width="2.8"/></svg>
                     </a>
-                    <a href="./cv/Maher_Sheikhi_CV_DE.pdf?v=profile-alignment" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-button" aria-label="View German CV (PDF)">
+                    <a href="./cv/Maher_Sheikhi_CV_DE.pdf?v=transformer-comparison-20261207" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-button" aria-label="View German CV (PDF)">
                         <span>CV (DE)</span>
                         <svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true" focusable="false" class="cv-flag"><rect width="24" height="6" fill="#000"/><rect y="6" width="24" height="6" fill="#DD0000"/><rect y="12" width="24" height="6" fill="#FFCE00"/></svg>
                     </a>
@@ -286,6 +286,8 @@ I am driven by one question: how can we turn technically interesting ideas into 
                             <span class="skill-tag">Clustering &amp; PCA</span>
                             <span class="skill-tag">Neural Networks</span>
                             <span class="skill-tag">Deep Learning</span>
+                            <span class="skill-tag">PyTorch</span>
+                            <span class="skill-tag">Attention &amp; Transformers</span>
                             <span class="skill-tag">Model Evaluation</span>
                             <span class="skill-tag">Computer Vision</span>
                             <span class="skill-tag">Computational Neuroscience</span>
@@ -447,10 +449,11 @@ I am driven by one question: how can we turn technically interesting ideas into 
                         <div class="project-cover"><span class="project-number">05</span></div>
                         <div class="project-body">
                             <div class="project-title">EEG Signal Processing &amp; Machine Learning</div>
-                            <div class="project-subtitle">Reproducible BCI learning project</div>
-                            <div class="project-desc">Synthetic EEG preprocessing, event-aligned epochs, ERP and bandpower features, supervised classification and held-out evaluation. Educational simulation, not validated human EEG decoding.</div>
-                            <div class="project-tech"><span class="tech-pill">Python</span><span class="tech-pill">MNE</span><span class="tech-pill">SciPy</span><span class="tech-pill">scikit-learn</span></div>
-                            <a href="https://github.com/mahersheikhi/Machine-Learning-Classifier-for-Brain-Signals" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+                            <div class="project-subtitle">Transformer versus conventional classifiers</div>
+                            <div class="project-desc">Built a PyTorch Transformer with attention across EEG channels and compared it with logistic regression, SVM, random forest and an MLP using identical bandpower features. Three training seeds, training-only scaling, validation-based checkpoints and ROC evaluation. Mean balanced accuracy: 60.4% for the Transformer versus 70.8% for logistic regression on 30 synthetic test trials. Educational simulation, not validated human EEG decoding.</div>
+                            <div class="project-tech"><span class="tech-pill">Python</span><span class="tech-pill">PyTorch</span><span class="tech-pill">Transformers</span><span class="tech-pill">MNE</span><span class="tech-pill">scikit-learn</span></div>
+                            <a href="https://github.com/mahersheikhi/Machine-Learning-Classifier-for-Brain-Signals" target="_blank" rel="noopener noreferrer" class="project-link">View Project</a>
+                            <a href="https://github.com/mahersheikhi/Machine-Learning-Classifier-for-Brain-Signals/blob/main/results/transformer/RESULTS.md" target="_blank" rel="noopener noreferrer" class="project-link">Read Comparison</a>
                         </div>
                     </div>
                     <div class="project-card">

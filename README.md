@@ -17,7 +17,7 @@ Personal portfolio covering clinical engineering, applied AI, software integrati
 | Project | Focus |
 | --- | --- |
 | [PDF Policy RAG Assistant](https://github.com/mahersheikhi/PDF-based-RAG-assistant) | PDF ingestion, embeddings, semantic retrieval, optional local LLM, Docker |
-| [EEG Signal Processing & Machine Learning](https://github.com/mahersheikhi/Machine-Learning-Classifier-for-Brain-Signals) | MNE preprocessing, ERP and bandpower features, supervised evaluation on synthetic EEG |
+| [EEG Signal Processing & Machine Learning](https://github.com/mahersheikhi/Machine-Learning-Classifier-for-Brain-Signals) | PyTorch channel-attention Transformer compared with logistic regression, SVM, random forest and MLP on identical synthetic EEG bandpower; three training seeds, ROC AUC and balanced accuracy |
 | [Automated Stock Research Agent](https://github.com/mahersheikhi/automated-stock-research-agent) | Market data, explainable screening, Streamlit and Telegram demo |
 | [NeuroScan AI](https://github.com/mahersheikhi/AI_NeuroScan) | Medical imaging research prototype |
 
